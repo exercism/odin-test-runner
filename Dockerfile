@@ -3,7 +3,7 @@ ARG ARCH=amd64
 ARG TARBALL="odin-linux-${ARCH}-${ODIN_REF}.tar.gz"
 ARG URL="https://github.com/odin-lang/Odin/releases/download/${ODIN_REF}/${TARBALL}"
 
-FROM ubuntu:26.04@sha256:6a06111c3b0a8600feadb270aec771dc239bf407b25625f93f44ab00e11f4d3c
+FROM ubuntu:26.04@sha256:d66b366dac61b575bee2aef07e9c26e8070096fbe84a3d4d3eb0da069b5d76db
 
 ENV DEBIAN_FRONTEND=noninteractive
 # Odin only uses an external tool to link the test executable. gcc and libc6-dev
